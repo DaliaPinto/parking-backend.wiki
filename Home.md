@@ -11,9 +11,9 @@ cd NameDirectory
 3. Open .env_example copy content and paste in .env file
 4. Fill this fields, based on your mysql data.
 
-_DB_DATABASE=database_name_
-_DB_USERNAME=phpmyadmin_username_
-_DB_PASSWORD=(if don't has password, just leave empty)._
+* _DB_DATABASE=database_name_
+* _DB_USERNAME=phpmyadmin_username_
+* _DB_PASSWORD=(if don't has password, just leave empty)._
 
 **In cmd**
 
